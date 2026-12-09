@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:47:19.074Z",
+  "generatedAt": "2026-12-09T20:51:16.169Z",
   "organization": "Spark-Relics",
   "personalRepoOwner": "ad-naan",
   "founderLogin": "ad-naan",
@@ -15,7 +15,7 @@
       "blog": "",
       "followers": 88,
       "following": 0,
-      "publicRepos": 56,
+      "publicRepos": 57,
       "joinedAt": "2017-08-22T00:56:32Z",
       "role": "Member"
     },
@@ -102,7 +102,7 @@
       "fullName": "ad-naan/Adnify",
       "description": "A local‑first AI Agent IDE that plans, edits, debugs and ships projects. Your clever otter‑flavored coding teammate.🦦",
       "url": "https://github.com/ad-naan/Adnify",
-      "homepage": "https://www.adnaan.one",
+      "homepage": "https://adnify.adnaan.one",
       "private": false,
       "language": "TypeScript",
       "topics": [
@@ -111,9 +111,9 @@
         "codex"
       ],
       "stars": 308,
-      "forks": 50,
+      "forks": 49,
       "openIssues": 3,
-      "updatedAt": "2026-12-01T12:44:45Z",
+      "updatedAt": "2026-12-09T14:40:07Z",
       "image": "/assets/spark/generated/project-memory-v3.jpg"
     },
     {
