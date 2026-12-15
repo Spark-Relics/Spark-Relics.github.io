@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:49:46.258Z",
+  "generatedAt": "2026-12-15T10:02:19.090Z",
   "organization": "Spark-Relics",
   "personalRepoOwner": "ad-naan",
   "founderLogin": "ad-naan",
@@ -28,7 +28,7 @@
       "company": "@Spark-Relics",
       "location": "China",
       "blog": "https://gitee.com/adnaan",
-      "followers": 27,
+      "followers": 28,
       "following": 31,
       "publicRepos": 27,
       "joinedAt": "2024-03-19T06:17:36Z",
@@ -43,7 +43,7 @@
       "company": "Baidu",
       "location": "Vibing...",
       "blog": "kerwin2046.github.io",
-      "followers": 26,
+      "followers": 27,
       "following": 90,
       "publicRepos": 150,
       "joinedAt": "2021-04-24T08:50:04Z",
@@ -110,10 +110,10 @@
         "claude-code",
         "codex"
       ],
-      "stars": 308,
+      "stars": 307,
       "forks": 49,
       "openIssues": 3,
-      "updatedAt": "2026-12-09T14:40:07Z",
+      "updatedAt": "2026-12-15T04:17:47Z",
       "image": "/assets/spark/generated/project-memory-v3.jpg"
     },
     {
@@ -170,10 +170,10 @@
         "cc",
         "claude-code"
       ],
-      "stars": 11,
+      "stars": 10,
       "forks": 5,
       "openIssues": 0,
-      "updatedAt": "2026-11-17T15:45:04Z",
+      "updatedAt": "2026-12-15T04:17:47Z",
       "image": "/assets/spark/generated/project-studio-v3.jpg"
     },
     {
@@ -190,10 +190,10 @@
         "official-website",
         "website"
       ],
-      "stars": 7,
+      "stars": 6,
       "forks": 0,
       "openIssues": 0,
-      "updatedAt": "2026-11-27T06:37:07Z",
+      "updatedAt": "2026-12-15T04:17:47Z",
       "image": "/assets/spark/generated/project-memory-v3.jpg"
     },
     {
@@ -349,7 +349,7 @@
     "projects": 13,
     "openSourceProjects": 13,
     "privateProjects": 0,
-    "stars": 378,
+    "stars": 375,
     "contributors": 13,
     "locations": 3
   }
