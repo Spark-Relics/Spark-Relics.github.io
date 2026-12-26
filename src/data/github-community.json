@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:48:29.062Z",
+  "generatedAt": "2026-12-26T12:57:18.619Z",
   "organization": "Spark-Relics",
   "personalRepoOwner": "ad-naan",
   "founderLogin": "ad-naan",
@@ -40,9 +40,9 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/83115098?v=4",
       "profileUrl": "https://github.com/kerwin2046",
       "bio": "Full-Stack Engineer · Building with AI & Agents · Open to Remote\r\n",
-      "company": "Baidu",
-      "location": "Vibing...",
-      "blog": "kerwin2046.github.io",
+      "company": "",
+      "location": "",
+      "blog": "",
       "followers": 25,
       "following": 92,
       "publicRepos": 151,
@@ -88,7 +88,7 @@
       "company": "",
       "location": "",
       "blog": "",
-      "followers": 2,
+      "followers": 1,
       "following": 5,
       "publicRepos": 1,
       "joinedAt": "2026-11-08T05:17:36Z",
@@ -351,6 +351,6 @@
     "privateProjects": 0,
     "stars": 371,
     "contributors": 13,
-    "locations": 3
+    "locations": 2
   }
 }
